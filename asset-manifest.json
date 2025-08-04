@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/intern-portal/static/css/main.9810d1d9.css",
+    "main.js": "/intern-portal/static/js/main.4885aec5.js",
+    "index.html": "/intern-portal/index.html",
+    "main.9810d1d9.css.map": "/intern-portal/static/css/main.9810d1d9.css.map",
+    "main.4885aec5.js.map": "/intern-portal/static/js/main.4885aec5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9810d1d9.css",
+    "static/js/main.4885aec5.js"
+  ]
+}
